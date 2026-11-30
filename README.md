@@ -1,5 +1,5 @@
-## Hi there 👋
+## hello people I am baron reisen 👋🥰
 
 <div align="center">
-  ![Metrics](./github-metrics.svg?refresh=1)
+  <img src="./github-metrics.svg" alt="Metrics">
 </div>
